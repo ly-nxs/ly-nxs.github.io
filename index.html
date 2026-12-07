@@ -1,229 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Cai Carter</title>
-    <meta name="description" content="Portfolio of Cai Carter" />
-    <meta property="og:title" content="Cai Carter's Portfolio" />
-    <meta property="og:description" content="Explore the work of Cai Carter" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cai Carter</title>
+    <meta name="description" content="Portfolio and personal projects of Cai Carter" />
+    <meta property="og:title" content="Cai Carter" />
+    <meta property="og:description" content="Explore the resume, photography, and projects of Cai Carter" />
     <meta property="twitter:card" content="summary_large_image" />
-
-    <style data-tag="reset-style-sheet">
-      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
-    </style>
-    <style data-tag="default-style-sheet">
-      html {
-        font-family: Inter;
-        font-size: 16px;
-      }
-
-      body {
-        font-weight: 400;
-        font-style:normal;
-        text-decoration: none;
-        text-transform: none;
-        letter-spacing: normal;
-        line-height: 1.15;
-        color: var(--dl-color-theme-neutral-dark);
-        background: var(--dl-color-theme-neutral-light);
-
-        fill: var(--dl-color-theme-neutral-dark);
-      }
-    </style>
     <link
       rel="stylesheet"
-      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=STIX+Two+Text:wght@500;600;700&display=swap"
     />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
-      data-tag="font"
-    />
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
-    />
+    <link rel="stylesheet" href="./assets/style.css" />
+    <link rel="stylesheet" href="./assets/index.css" />
   </head>
   <body>
-    <link rel="stylesheet" href="./assets/style.css" />
-    <div>
-      <link href="./assets/index.css" rel="stylesheet" />
-
-      <div class="home-container">
-        <navbar8-wrapper class="navbar8-wrapper">
-          <!--Navbar8 component-->
-          <header class="navbar8-container1 navbar8">
-            <a href="index.html" class="navbar8-navlink1">
-              <img
-                alt="Home Icon"
-                src="public/fdc7b6e6b05059ea2d2f555822b5abc84951f3d6-200h.webp"
-                class="navbar8-image1"
-              />
-            </a>
-           
-            <a
-            href="index.html"
-            
-            class="thq-button-animated thq-button-outline"
-            style="margin:1%"
-          >
-            <span class="navbar8-text1"
-             
-            >
-              <fragment class="home-fragment3" >
-                <span class="home-text3" >Home</span>
-              </fragment>
-            </span>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="index.html" class="brand-link">
+            <img
+              src="assets/avatar-placeholder.svg"
+              alt="Cai Carter"
+              class="brand-avatar"
+            />
+            <span>Cai Carter</span>
           </a>
-          <a
-            href="./html/portfolio.html"
-            
-            class=" thq-button-animated thq-button-outline"
-            style="margin: 1%;"
-          >
-            <span class="navbar8-text1"
-             
-            >
-              <fragment class="home-fragment3" >
-                <span class="home-text3" >Portfolio</span>
-              </fragment>
-            </span>
-          </a>
+          <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+            <a href="html/portfolio.html" class="nav-link">Resume</a>
+            <a href="html/personal-projects.html" class="nav-link">Personal Projects</a>
+            <a href="html/contact.html" class="nav-link">Contact</a>
+          </nav>
+        </div>
+      </header>
 
-          <a
-          href="./html/contact.html"
-          
-          class="thq-button-animated thq-button-outline"
-          style="margin: 1%;"
-        >
-          <span class="navbar8-text1">
-            <fragment class="home-fragment3">
-              <span class="home-text3">Contact Me</span>
-            </fragment>
-          </span>
-        </a>
-
-          </header>
-        </navbar8-wrapper>
-        <hero17-wrapper class="hero17-wrapper">
-          <!--Hero17 component-->
-          <div class="hero17-header78">
-            <div class="hero17-container1">
+      <main class="site-main">
+        <section class="home-hero">
+          <div class="container home-hero-grid">
+            <div class="home-avatar-frame">
               <img
-                alt="Hero Image"
-                src="public/fdc7b6e6b05059ea2d2f555822b5abc84951f3d6-300h.webp"
-                class="hero17-placeholder-image10 thq-img-scale thq-img-ratio-1-1"
+                src="assets/avatar-placeholder.svg"
+                alt="profile placeholder"
+                class="home-avatar-image"
               />
-              <div
-                class="hero17-column thq-section-padding thq-section-max-width"
-              >
-                <div class="hero17-content1">
-                  <h1 class="hero17-text1 thq-heading-1">
-                    <fragment class="home-fragment5">
-                      <span class="home-text5">Hi, I'm Cai!</span>
-                    </fragment>
-                  </h1>
-                  <p class="hero17-text2 thq-body-large">
-                    <fragment class="home-fragment4">
-                      <span class="home-text4">
-                        About me 
-                        <!--- add more here --->
-                      </span>
-                    </fragment>
-                  </p>
-                </div>
-                <div class="hero17-actions"></div>
-              </div>
             </div>
-            <p class="hero17-text3 thq-body-large">
-              <fragment class="home-fragment6">
-                <span class="home-text6">
-                  - Projects -
-                </span>
-              </fragment>
-            </p>
-            <div class="hero17-content2">
-              <div
-                class="hero17-row-container1 thq-animated-group-container-horizontal thq-mask-image-horizontal"
-              >
-                <div class="thq-animated-group-horizontal" href="./wdd131/index.html">
-                  <a href="./wdd131/wwr/index.html">
-                    <div class="hero17-placeholder-div thq-img-scale thq-img-ratio-1-1">
-                      Whitewater Rafting Project
-                    </div>
-                  </a>
-                  <a href="./wdd131/index.html">
-                    <div class="hero17-placeholder-div thq-img-scale thq-img-ratio-1-1">
-                      WDD131 Class Homepage
-                    </div>
-                  </a>
-                  <a href="./html/portfolio.html">
-                    <div class="hero17-placeholder-div thq-img-scale thq-img-ratio-1-1">
-                      Portfolio Page
-                    </div>
-                  </a>
-                  <a href="./html/personal-projects.html">
-                    <div class="hero17-placeholder-div thq-img-scale thq-img-ratio-1-1">
-                      Personal Projects
-                    </div>
-                  </a>
-                </div>
+            <div>
+              <span class="home-hero-eyebrow">Welcome</span>
+              <h1 class="home-hero-title">Hi, I'm Cai!</h1>
+              <p class="home-hero-bio">
+                Web developer, photographer, and student. Explore my resume, browse my photography gallery and coding projects, or reach out directly.
+              </p>
+              <div class="home-hero-actions">
+                <a href="html/portfolio.html" class="btn btn-primary">View Resume</a>
+                <a href="html/personal-projects.html" class="btn btn-outline">Personal Projects</a>
+                <a href="html/contact.html" class="btn btn-outline">Contact Me</a>
               </div>
-            </div>
-            
             </div>
           </div>
-        </hero17-wrapper>
-        <footer4-wrapper class="footer4-wrapper">
-          <!--Footer4 component-->
-          <footer class="footer4-footer7 thq-section-padding">
-            <div class="footer4-max-width thq-section-max-width">
-              <div class="footer4-content">
-                <div class="footer4-logo"></div>
-                <div class="footer4-links">
-                  
-                  <a
-                    href="https://github.com/ly-nxs/"
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    class="thq-body-small"
-                  >
-                    <fragment class="home-fragment8">
-                      <span class="home-text8">GitHub</span>
-                    </fragment>
-                  </a>
-                  
-                </div>
-              </div>
-              <div class="footer4-credits">
-                <div class="thq-divider-horizontal"></div>
-                <div class="footer4-row">
-                  <div class="footer4-container">
-                    <span class="thq-body-small">©&nbsp; 2026 Cai Carter</span>
-                  </div>
-                  <div class="footer4-footer-links"></div>
-                </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <h2 class="section-title">Featured Links &amp; Projects</h2>
+                <p class="section-subtitle">Quick access to my resume, personal work, and web coursework.</p>
               </div>
             </div>
-          </footer>
-        </footer4-wrapper>
-      </div>
+
+            <div class="projects-grid">
+              <a href="html/portfolio.html" class="project-tile">
+                <div>
+                  <span class="project-tile-tag">Career</span>
+                  <h3 class="project-tile-title">Resume</h3>
+                </div>
+                <p class="project-tile-desc">My resume</p>
+              </a>
+
+              <a href="html/personal-projects.html" class="project-tile">
+                <div>
+                  <span class="project-tile-tag">Creative</span>
+                  <h3 class="project-tile-title">Personal Projects</h3>
+                </div>
+                <p class="project-tile-desc">Favorite photography gallery and other stuff.</p>
+              </a>
+
+              <a href="wdd131/wwr/index.html" class="project-tile">
+                <div>
+                  <span class="project-tile-tag">Web Dev</span>
+                  <h3 class="project-tile-title">Whitewater Rafting</h3>
+                </div>
+                <p class="project-tile-desc">Web project for WDD131.</p>
+              </a>
+
+              <a href="wdd131/index.html" class="project-tile">
+                <div>
+                  <span class="project-tile-tag">Coursework</span>
+                  <h3 class="project-tile-title">WDD131 Homepage</h3>
+                </div>
+                <p class="project-tile-desc">Classwork pages and ICE exercises showcase.</p>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span class="footer-copy">© 2026 Cai Carter</span>
+          <div class="footer-links">
+            <a
+              href="https://github.com/ly-nxs/"
+              target="_blank"
+              rel="noreferrer noopener"
+              class="footer-link"
+            >GitHub</a>
+            <a href="html/contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+      </footer>
     </div>
   </body>
 </html>

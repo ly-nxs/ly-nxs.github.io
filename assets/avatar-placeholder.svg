@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="avatar-bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#302623" />
+      <stop offset="100%" stop-color="#191818" />
+    </linearGradient>
+    <linearGradient id="avatar-accent" x1="64" y1="48" x2="192" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F55D04" />
+      <stop offset="100%" stop-color="#D1510A" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="32" fill="url(#avatar-bg)" />
+  <circle cx="128" cy="96" r="42" fill="url(#avatar-accent)" opacity="0.92" />
+  <path d="M52 222c4-42 34-68 76-68s72 26 76 68" fill="url(#avatar-accent)" opacity="0.92" />
+</svg>
